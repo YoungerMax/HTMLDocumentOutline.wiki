@@ -11,3 +11,10 @@ CSS file that styles index.html
 
 ## app.js
 JavaScript file that links to index.html
+
+# Future additions
+## Download files
+I think it would be handy if this could do the CSS and JavaScript files too. After, you could download them.
+
+## Dark mode
+Simple enough. Dark mode.
